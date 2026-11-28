@@ -15217,7 +15217,38 @@
      "quote": "في صيف عام 1962، غاص الجيولوجي الفرنسي الشاب ميشيل سيفر داخل كهف جليدي في جبال الألب الفرنسية وهو لا يعلم أنه على وشك تغيير فهم العلماء للزمن نفسه."
     }
    ]
+  },
+  "15332": {
+   "hash": "4bed39b60dfb",
+   "checked": "2026-11-28T17:16:28.396Z",
+   "queries": [
+    "لا يوجد دليل علمي مؤكد يثبت وجود كائنات فضائية أو زيارتها للأرض",
+    "جسم طائر مجهول كائنات فضائية دليل علمي 1947",
+    "Unidentified flying object"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D9%85_%D8%B7%D8%A7%D8%A6%D8%B1_%D9%85%D8%AC%D9%87%D9%88%D9%84",
+     "name": "جسم طائر مجهول",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 54,
+     "quote": "أما بالنسبة للاستعمال الشعبي، فقد دخل مصطلح الأجسام الطائرة المجهولة حيز الاستعمال للإشارة إلى مزاعم مشاهدة مركبات فضائية."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
+     "name": "Unidentified flying object",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 51,
+     "quote": "An unidentified flying object (UFO) is an object or phenomenon seen in the sky but not yet identified or explained. The term was coined when United States Air Force (USAF) investigations into flying saucers…"
+    }
+   ]
   }
  },
- "updated": "2026-11-28T17:01:13.790Z"
+ "updated": "2026-11-28T17:16:28.397Z"
 }
