@@ -1,7 +1,11 @@
 {
- "generated": "2026-11-28T11:46:20.170Z",
- "count": 10,
+ "generated": "2026-11-28T12:16:27.083Z",
+ "count": 17,
  "paths": [
+  "topic/gta.html",
+  "topic/gta-page-2.html",
+  "archive/page-3.html",
+  "archive/page-6.html",
   "archive/page-17.html",
   "archive/page-18.html",
   "archive/page-22.html",
@@ -11,6 +15,9 @@
   "archive/page-31.html",
   "archive/page-33.html",
   "archive/page-37.html",
-  "archive/page-40.html"
+  "archive/page-40.html",
+  "post/anime-10977.html",
+  "post/music-2301.html",
+  "post/games-59145.html"
  ]
 }
