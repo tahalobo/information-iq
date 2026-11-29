@@ -15257,7 +15257,48 @@
     "مدينة السلام اتصال بالإنترنت اسوة بدبي"
    ],
    "sources": []
+  },
+  "15335": {
+   "hash": "7e3bf76a43d2",
+   "checked": "2026-11-29T09:01:25.357Z",
+   "queries": [
+    "هل ينتقل مرض السحايا عبر الهواء كما كان ينتقل فيروس كورونا؟",
+    "التهاب السحايا فيروس كورونا ينتقل الهواء",
+    "Meningitis"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8_%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7",
+     "name": "التهاب السحايا",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 72,
+     "quote": "كلاهما يمكن أن ينتقل عن طريق الرذاذ من إفرازات الجهاز التنفسي أثناء اتصال وثيق مثل التقبيل، العطس أو السعال على أحد الأشخاص، ولكن لا يمكن أن تنتشر فقط عن طريق تنفس هواء كان شخص مصاب بالتهاب السحايا قد تنفسه."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Meningitis",
+     "name": "Meningitis",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 68,
+     "quote": "Meningitis is acute or chronic inflammation of the protective membranes covering the brain and spinal cord, collectively called the meninges. The most common symptoms are fever, intense headache, vomiting,…"
+    },
+    {
+     "url": "https://www.altebby.com/%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%81%D9%8A%D8%B1%D9%88%D8%B3-%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7-%D9%82%D8%AF-%D9%8A/",
+     "name": "منظمة الصحة العالمية: فيروس كورونا قد ينتقل عبر الهواء",
+     "site": "الدليل الطبي Altebby",
+     "host": "altebby.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 57,
+     "quote": "أشارت منظمة الصحة العالمية في بيان إعلامي أن فيروس كورونا قد ينتقل عبر الهواء ، وأن تلك الفرضية ليست مستبعدة."
+    }
+   ]
   }
  },
- "updated": "2026-11-29T08:46:14.083Z"
+ "updated": "2026-11-29T09:01:25.358Z"
 }
