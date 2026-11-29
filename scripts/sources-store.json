@@ -15307,7 +15307,48 @@
     "تجنب المخاطر أسماك الزينة الاعتقاد الشائع"
    ],
    "sources": []
+  },
+  "15337": {
+   "hash": "cb43defed0f6",
+   "checked": "2026-11-29T17:16:38.017Z",
+   "queries": [
+    "ظهر مصطلح «هوت دوغ» في الولايات المتحدة خلال أواخر القرن التاسع عشر Dachshund",
+    "الولايات المتحدة القرن التاسع عشر مصطلح النقانق",
+    "United States Dachshund"
+   ],
+   "sources": [
+    {
+     "url": "https://americandachshunds.com/",
+     "name": "American Dachshunds",
+     "site": "American Dachshunds",
+     "host": "americandachshunds.com",
+     "lang": "en",
+     "kind": "web",
+     "match": 85,
+     "quote": "healthy pets dachshund puppies"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dachshund",
+     "name": "Dachshund",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 60,
+     "quote": "The Dachshund, also known as the Dackel or Teckel, is a German breed of short-legged, long-bodied dog of hound type. It may be smooth-haired, wire-haired, or long-haired, in various colors."
+    },
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+     "name": "الولايات المتحدة",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 54,
+     "quote": "تعد الولايات المتحدة رائدة في مجال البحث العلمي والابتكار التكنولوجي منذ أواخر القرن التاسع عشر."
+    }
+   ]
   }
  },
- "updated": "2026-11-29T17:01:16.677Z"
+ "updated": "2026-11-29T17:16:38.018Z"
 }

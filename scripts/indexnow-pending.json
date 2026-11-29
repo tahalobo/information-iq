@@ -1,7 +1,12 @@
 {
- "generated": "2026-11-29T17:01:40.537Z",
- "count": 20,
+ "generated": "2026-11-29T17:17:00.830Z",
+ "count": 27,
  "paths": [
+  "topic/تاريخ-وشخصيات.html",
+  "topic/تاريخ-وشخصيات-page-2.html",
+  "topic/تاريخ-وشخصيات-page-3.html",
+  "topic/تاريخ-وشخصيات-page-4.html",
+  "topic/الولايات-المتحدة.html",
   "archive/page-13.html",
   "archive/page-17.html",
   "archive/page-20.html",
@@ -21,6 +26,8 @@
   "archive/page-40.html",
   "archive/page-41.html",
   "archive/page-42.html",
-  "archive/page-43.html"
+  "archive/page-43.html",
+  "post/tg-15337.html",
+  "post/games-59158.html"
  ]
 }
