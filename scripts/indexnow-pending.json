@@ -1,7 +1,12 @@
 {
- "generated": "2026-11-30T16:16:37.758Z",
- "count": 16,
+ "generated": "2026-11-30T16:32:13.080Z",
+ "count": 21,
  "paths": [
+  "topic/تاريخ-وشخصيات.html",
+  "topic/تاريخ-وشخصيات-page-2.html",
+  "topic/تاريخ-وشخصيات-page-3.html",
+  "topic/تاريخ-وشخصيات-page-4.html",
+  "archive/page-7.html",
   "archive/page-20.html",
   "archive/page-21.html",
   "archive/page-22.html",
@@ -17,6 +22,6 @@
   "archive/page-40.html",
   "archive/page-42.html",
   "archive/page-43.html",
-  "post/anime-11021.html"
+  "post/tg-15340.html"
  ]
 }

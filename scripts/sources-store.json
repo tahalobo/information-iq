@@ -15410,7 +15410,48 @@
      "quote": "The Voynich manuscript (, VOY-nitch) is an illustrated codex, hand-written in an undeciphered script referred to as \"Voynichese\". Carbon dating and stylistic analyses indicate it may have been composed in the…"
     }
    ]
+  },
+  "15340": {
+   "hash": "0a298542dd41",
+   "checked": "2026-11-30T16:31:43.793Z",
+   "queries": [
+    "تُعد الترنيمة الحورية السادسة أقدم مقطوعة موسيقية مدونة شبه مكتملة معروفة حتى",
+    "الأغاني الحورية الساحل السوري الترنيمة مقطوعة 1400",
+    "Hurrian songs"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%BA%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%AD%D9%88%D8%B1%D9%8A%D8%A9",
+     "name": "الأغاني الحورية",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 64,
+     "quote": "واحتوى أحد الألواح الصلصالية المُكتشفة على كَاملِ كَلماتِ تَرنيمةِ الحُوريّةِ التي تّمَجِّدُ الآلهة نيغال (إلهة القمر)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hurrian_songs",
+     "name": "Hurrian songs",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 60,
+     "quote": "The Hurrian songs (or Hurrian Hymns) are a collection of music written in cuneiform on clay tablets excavated from the ancient city of Ugarit, a headland in northern Syria, which date to approximately 1400…"
+    },
+    {
+     "url": "https://grokipedia.com/page/Hurrian_songs",
+     "name": "Hurrian songs",
+     "site": "Grokipedia",
+     "host": "grokipedia.com",
+     "lang": "en",
+     "kind": "web",
+     "match": 70,
+     "quote": "Hurrian songs are a collection of ancient religious hymns composed in the Hurrian language and inscribed in cuneiform script on clay tablets excavated from…"
+    }
+   ]
   }
  },
- "updated": "2026-11-30T16:16:15.080Z"
+ "updated": "2026-11-30T16:31:43.793Z"
 }
