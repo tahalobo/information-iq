@@ -1,7 +1,13 @@
 {
- "generated": "2026-12-01T04:31:23.003Z",
- "count": 19,
+ "generated": "2026-12-01T07:01:36.892Z",
+ "count": 26,
  "paths": [
+  "topic/index.html",
+  "topic/أخبار-العراق-والعالم.html",
+  "topic/أخبار-العراق-والعالم-page-2.html",
+  "topic/أخبار-العراق-والعالم-page-3.html",
+  "topic/الاقتصاد-والمال.html",
+  "archive/",
   "archive/page-10.html",
   "archive/page-13.html",
   "archive/page-19.html",
@@ -20,6 +26,7 @@
   "archive/page-39.html",
   "archive/page-41.html",
   "archive/page-42.html",
-  "archive/page-43.html"
+  "archive/page-43.html",
+  "post/news-125175.html"
  ]
 }
