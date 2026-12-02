@@ -15590,7 +15590,58 @@
      "quote": "9- أثينا : إلهة المعرفة والحكمة والحرب ولدت من رأسه مدججة بالسلاح والذكاء وشفيعة مدينة أثينا، ابنة الملك زيوس."
     }
    ]
+  },
+  "15350": {
+   "hash": "dd39f0efbb23",
+   "checked": "2026-12-02T20:46:37.939Z",
+   "queries": [
+    "أول متحف إلكتروني عراقي: حضارة سبعة آلاف عام بين يديك 0 ⃣",
+    "المتحف العراقي وادي الرافدين إلكتروني حضارة",
+    "Iraq Museum"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A",
+     "name": "المتحف العراقي",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 69,
+     "quote": "فضلاً عن إظهار المتحف الافتراضي لقطع أثرية غير موجودة في المتحف العراقي."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Iraq_Museum",
+     "name": "Iraq Museum",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 65,
+     "quote": "The Iraq Museum (Arabic: المتحف العراقي)  is the national museum of Iraq, located in Baghdad. The Iraq Museum contains relics from the Mesopotamian, Abbasid, and Persian civilizations. It was looted during and…"
+    },
+    {
+     "url": "https://www.annahar.com/culture/371438/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8%D9%87-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B3%D9%86%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%B3%D9%82%D9%81-%D9%88%D8%A7%D8%AD%D8%AF",
+     "name": "المتحف العراقي: مئة عام من التاريخ والتراث العريق",
+     "site": "annahar.com",
+     "host": "annahar.com",
+     "lang": "ar",
+     "kind": "news",
+     "match": 58,
+     "quote": "على الأرض التي شهدت ولادة تلك الحضارات، يقوم المتحف العراقي في بغداد ، حاملاً إرثاً يمتد آلاف السنين."
+    },
+    {
+     "url": "https://www.dorar-aliraq.net/threads/909077-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%B1%D9%88%D9%8A-%D8%AD%D8%B6%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D9%81%D8%AF%D9%8A%D9%86",
+     "name": "المتحف العراقي.. تاريخ يروي حضارة وادي الرافدين",
+     "site": "درر العراق",
+     "host": "dorar-aliraq.net",
+     "lang": "ar",
+     "kind": "web",
+     "match": 58,
+     "quote": "ووفق المدير العام لدائرة المتاحف العراقية لمى ياس الدوري، فإن عدد القطع المعروضة في المتحف العراقي تبلغ عشرة آلاف قطعة تغطي جميع الحقب التاريخية، بدايةً من العصور الحجرية الأولى وانتهاءً بالحضارة الإسلامية، مع…"
+    }
+   ]
   }
  },
- "updated": "2026-12-02T20:31:13.066Z"
+ "updated": "2026-12-02T20:46:37.939Z"
 }
