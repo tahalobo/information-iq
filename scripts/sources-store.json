@@ -15641,7 +15641,48 @@
      "quote": "ووفق المدير العام لدائرة المتاحف العراقية لمى ياس الدوري، فإن عدد القطع المعروضة في المتحف العراقي تبلغ عشرة آلاف قطعة تغطي جميع الحقب التاريخية، بدايةً من العصور الحجرية الأولى وانتهاءً بالحضارة الإسلامية، مع…"
     }
    ]
+  },
+  "15352": {
+   "hash": "51913da12f4c",
+   "checked": "2026-12-03T17:16:46.273Z",
+   "queries": [
+    "رحلة في تاريخ الأديان والمعتقدات الديانة الميثرائية.. أسرار الإمبراطورية الرومانية",
+    "المثرائية تاريخ الأديان الديانة الميثرائية",
+    "Mithraism"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AB%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9",
+     "name": "المثرائية",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 58,
+     "quote": "المِثرائية، وتُعرف أيضًا بالأسرار المِثرائية، (وتُكتب: الميثرائية) هي ديانة رومانية باطنية ترتكز على الإله مثرا."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Mithraism",
+     "name": "Mithraism",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 55,
+     "quote": "Mithraism, also known as the Mithraic mysteries or the Cult of Mithras, was a Roman mystery religion focused on the god Mithras. Although inspired by Iranian worship of the Zoroastrian divinity (yazata)…"
+    },
+    {
+     "url": "https://ar.facts.net/history/religion/40-%D8%AD%D9%82%D8%A7%D8%A6%D9%82-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%8A%D8%AB%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9/",
+     "name": "40 حقائق عن الميثرائية",
+     "site": "Facts.net",
+     "host": "ar.facts.net",
+     "lang": "ar",
+     "kind": "web",
+     "match": 58,
+     "quote": "الميثرائية كانت ديانة غامضة انتشرت في الإمبراطورية الرومانية."
+    }
+   ]
   }
  },
- "updated": "2026-12-03T17:01:16.977Z"
+ "updated": "2026-12-03T17:16:46.274Z"
 }
