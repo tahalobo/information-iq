@@ -1,12 +1,27 @@
 {
- "generated": "2026-12-04T10:01:32.317Z",
- "count": 6,
+ "generated": "2026-12-04T10:16:40.646Z",
+ "count": 21,
  "paths": [
-  "topic/أخبار-الموسيقى-والمشاهير.html",
-  "topic/أخبار-الموسيقى-والمشاهير-page-2.html",
-  "topic/أخبار-الموسيقى-والمشاهير-page-3.html",
-  "topic/أخبار-الموسيقى-والمشاهير-page-4.html",
-  "post/news-125433.html",
-  "post/music-2322.html"
+  "topic/أخبار-الأنمي-والمانغا.html",
+  "topic/أخبار-الأنمي-والمانغا-page-2.html",
+  "topic/أخبار-الأنمي-والمانغا-page-3.html",
+  "topic/أخبار-الأنمي-والمانغا-page-4.html",
+  "topic/أخبار-الأنمي-والمانغا-page-5.html",
+  "topic/أخبار-الأنمي-والمانغا-page-6.html",
+  "topic/أخبار-الأنمي-والمانغا-page-7.html",
+  "topic/الذكاء-الاصطناعي.html",
+  "topic/السينما-والأفلام.html",
+  "topic/السينما-والأفلام-page-2.html",
+  "topic/السينما-والأفلام-page-3.html",
+  "topic/الاقتصاد-والمال.html",
+  "topic/الولايات-المتحدة.html",
+  "topic/المانغا.html",
+  "topic/المانغا-page-2.html",
+  "archive/page-15.html",
+  "archive/page-16.html",
+  "archive/page-17.html",
+  "archive/page-19.html",
+  "post/anime-11121.html",
+  "post/movies-44652.html"
  ]
 }
