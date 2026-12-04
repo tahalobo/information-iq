@@ -1,7 +1,10 @@
 {
- "generated": "2026-12-04T16:31:50.431Z",
- "count": 15,
+ "generated": "2026-12-04T16:47:17.063Z",
+ "count": 19,
  "paths": [
+  "topic/أخبار-الألعاب.html",
+  "topic/أخبار-الألعاب-page-2.html",
+  "topic/أخبار-الألعاب-page-3.html",
   "archive/page-20.html",
   "archive/page-22.html",
   "archive/page-23.html",
@@ -16,6 +19,7 @@
   "archive/page-36.html",
   "archive/page-37.html",
   "archive/page-42.html",
-  "archive/page-44.html"
+  "archive/page-44.html",
+  "post/games-59227.html"
  ]
 }
