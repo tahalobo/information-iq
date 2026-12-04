@@ -1,7 +1,13 @@
 {
- "generated": "2026-12-03T23:46:40.070Z",
- "count": 16,
+ "generated": "2026-12-04T00:01:28.962Z",
+ "count": 21,
  "paths": [
+  "branch.html",
+  "channel.html",
+  "facts.html",
+  "files.html",
+  "",
+  "trending.html",
   "archive/page-16.html",
   "archive/page-19.html",
   "archive/page-22.html",
@@ -16,7 +22,6 @@
   "archive/page-38.html",
   "archive/page-39.html",
   "archive/page-41.html",
-  "archive/page-44.html",
-  "post/games-59187.html"
+  "archive/page-44.html"
  ]
 }
