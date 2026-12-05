@@ -15742,7 +15742,38 @@
      "quote": "موسوعة تاريخ الأديان (الزرادشتية، المانوية، اليهودية، المسيحية) _ الكتاب [5]"
     }
    ]
+  },
+  "15357": {
+   "hash": "062aa7d0543e",
+   "checked": "2026-12-05T09:16:31.718Z",
+   "queries": [
+    "الشرارة في عبقرية الأدب الروسي",
+    "روسيا الأدب الروسي عبقرية غوغول",
+    "Russia"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+     "name": "روسيا",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 54,
+     "quote": "وبالإضافة إلى ذلك، فإن إيفان أقنع بطريرك الكنيسة الروسية الأرثوذكسية بالبقاء في موسكو."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Russia",
+     "name": "Russia",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 50,
+     "quote": "Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries. With a…"
+    }
+   ]
   }
  },
- "updated": "2026-12-05T09:01:18.470Z"
+ "updated": "2026-12-05T09:16:31.719Z"
 }
