@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-05T00:47:00.049Z",
- "count": 18,
+ "generated": "2026-12-05T01:31:45.029Z",
+ "count": 27,
  "paths": [
+  "topic/index.html",
+  "topic/أخبار-الأفلام.html",
+  "topic/أخبار-الأفلام-page-2.html",
+  "topic/أخبار-الأفلام-page-3.html",
+  "topic/السينما-والأفلام.html",
+  "topic/السينما-والأفلام-page-2.html",
+  "topic/السينما-والأفلام-page-3.html",
+  "archive/",
   "archive/page-12.html",
   "archive/page-16.html",
   "archive/page-17.html",
@@ -19,6 +27,7 @@
   "archive/page-37.html",
   "archive/page-38.html",
   "archive/page-41.html",
-  "archive/page-43.html"
+  "archive/page-43.html",
+  "post/movies-44691.html"
  ]
 }
