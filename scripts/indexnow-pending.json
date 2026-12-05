@@ -1,25 +1,7 @@
 {
- "generated": "2026-12-05T21:52:36.663Z",
- "count": 37,
+ "generated": "2026-12-05T22:16:30.344Z",
+ "count": 21,
  "paths": [
-  "about.html",
-  "advertise.html",
-  "contact.html",
-  "methodology.html",
-  "news.html",
-  "privacy.html",
-  "tool-ai.html",
-  "tool-forensics.html",
-  "tool-image.html",
-  "tool-link.html",
-  "tool-metadata.html",
-  "tool-password.html",
-  "tool-qr.html",
-  "tool-reverse.html",
-  "tool-text.html",
-  "tools.html",
-  "verify.html",
-  "topic/الآثار-والمتاحف.html",
   "archive/page-15.html",
   "archive/page-16.html",
   "archive/page-17.html",
@@ -38,6 +20,8 @@
   "archive/page-36.html",
   "archive/page-39.html",
   "archive/page-41.html",
-  "archive/page-42.html"
+  "archive/page-42.html",
+  "post/news-125519.html",
+  "post/games-59446.html"
  ]
 }
