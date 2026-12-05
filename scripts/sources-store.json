@@ -15773,7 +15773,66 @@
      "quote": "Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries. With a…"
     }
    ]
+  },
+  "15358": {
+   "hash": "9d3d88562ed5",
+   "checked": "2026-12-05T17:16:19.296Z",
+   "queries": [
+    "الدروز"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%AD%D8%AF%D9%88%D9%86_%D8%AF%D8%B1%D9%88%D8%B2",
+     "name": "موحدون دروز",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 82,
+     "quote": "رسائل الحكمة هي النص الأساسي لإيمان ومعتقدات الموحدين الدروز."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Druze",
+     "name": "Druze",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 77,
+     "quote": "The Druze, who call themselves al-Muwaḥḥidūn (lit. 'the monotheists' or 'the unitarians'), are an esoteric religious group of Arabs who adhere to the Druze faith, an Abrahamic, esoteric, monotheistic, ethnic,…"
+    },
+    {
+     "url": "https://www.aljazeera.net/encyclopedia/2015/11/9/%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%B2%D9%8A%D8%A9",
+     "name": "الطائفة الدرزية.. \"بنو معروف\" المؤمنون بـ\"ميثاق ولي الزمان\"",
+     "site": "الجزيرة نت",
+     "host": "aljazeera.net",
+     "lang": "ar",
+     "kind": "news",
+     "match": 65,
+     "quote": "ويعرّف الدروز أنفسهم باسم الموحدين، أو \"بنو معروف\"، وهو اسم لقبيلة عربية اعتنقت الدرزية في بداياتها."
+    },
+    {
+     "url": "https://www.independentarabia.com/almejhar/druze",
+     "name": "من هم الدروز؟",
+     "site": "اندبندنت عربية",
+     "host": "independentarabia.com",
+     "lang": "ar",
+     "kind": "news",
+     "match": 58,
+     "quote": "يشكل الدروز مجتمعاً متماسكاً يتشارك أعرافاً وقيماً وطقوساً اجتماعية ودينية في دائرة شبه مغلقة على ذاتها، إذ إن السرية التي تحيط العقيدة الدرزية وإغلاق باب الدعوة الذي حظر أي انضمام إلى الطائفة من خارجها، جعل…"
+    },
+    {
+     "url": "https://sotor.com/%D9%85%D9%86_%D9%87%D9%85_%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%B2_%D9%88%D9%85%D8%A7_%D8%AF%D9%8A%D8%A7%D9%86%D8%AA%D9%87%D9%85",
+     "name": "من هم الدروز وما ديانتهم سطور",
+     "site": "sotor.com",
+     "host": "sotor.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 53,
+     "quote": "يرى الدروز أن الله سبحانه وتعالى قد حل بالحاكم بأمر الله الفاطمي."
+    }
+   ]
   }
  },
- "updated": "2026-12-05T17:01:19.430Z"
+ "updated": "2026-12-05T17:16:19.297Z"
 }
