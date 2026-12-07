@@ -15913,7 +15913,68 @@
     "موجود لكنه مدفون تدفنه الغفلة"
    ],
    "sources": []
+  },
+  "15366": {
+   "hash": "ff013c0ddb72",
+   "checked": "2026-12-07T09:16:48.956Z",
+   "queries": [
+    "العلويون Alevi",
+    "أتراك الحاج بكتاش ولي العلويون الأتراك",
+    "Turkish people Alevi"
+   ],
+   "sources": [
+    {
+     "url": "https://countercurrents.org/2026/03/the-question-of-the-alevi-minority-in-turkey-and-their-religious-identity/",
+     "name": "The Question of the Alevi Minority in Turkey and Their Religious Identity",
+     "site": "Countercurrents",
+     "host": "countercurrents.org",
+     "lang": "en",
+     "kind": "web",
+     "match": 85,
+     "quote": "Introduction Up to now, not once has Turkey’s President R. T. Erdoğan expressed a possibility of organizing a national referendum on Turkish membership to the…"
+    },
+    {
+     "url": "https://joshuaproject.net/index.php/people_groups/22661/TU",
+     "name": "Turk, Alevi in Türkiye (Turkey)",
+     "site": "joshuaproject.net",
+     "host": "joshuaproject.net",
+     "lang": "en",
+     "kind": "web",
+     "match": 85,
+     "quote": "Learn about the Turk, Alevi in Türkiye (Turkey) people group. Profiles include statistics, text, photo, map, progress indicator and language resources."
+    },
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AA%D8%B1%D8%A7%D9%83",
+     "name": "أتراك",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 54,
+     "quote": "بعد هزيمة الأتراك السلاجقة من قبل الغزو المغولي في الأناضول، وأصبح الأتراك تابعة للإيلخانية التي أسست إمبراطورية خاصة بهم في منطقة واسعة تمتد من أفغانستان ليومنا حاليا تركيا."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Turkish_people",
+     "name": "Turkish people",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 51,
+     "quote": "Turks (Turkish: Türkler), or Turkish people, are the largest Turkic ethnic group, comprising the majority of the population of Turkey and Northern Cyprus. They generally speak the various Turkish dialects. In…"
+    },
+    {
+     "url": "https://facts.net/history/religion/30-facts-about-alevi/",
+     "name": "30 Facts About Alevi",
+     "site": "Facts.net",
+     "host": "facts.net",
+     "lang": "en",
+     "kind": "web",
+     "match": 57,
+     "quote": "Alevism is a unique branch of Islam with rich traditions and beliefs. Originating in Turkey, it blends elements of Shia Islam, Sufism, and local customs. Alevis"
+    }
+   ]
   }
  },
- "updated": "2026-12-07T09:01:12.882Z"
+ "updated": "2026-12-07T09:16:48.957Z"
 }
