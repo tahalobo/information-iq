@@ -15974,7 +15974,67 @@
      "quote": "Alevism is a unique branch of Islam with rich traditions and beliefs. Originating in Turkey, it blends elements of Shia Islam, Sufism, and local customs. Alevis"
     }
    ]
+  },
+  "15367": {
+   "hash": "cb9a3f102de0",
+   "checked": "2026-12-07T17:01:42.949Z",
+   "queries": [
+    "الماسونية",
+    "الماسونية البناؤون الأحرار البنائين تشييد 1717"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%A7%D8%B3%D9%88%D9%86%D9%8A%D8%A9",
+     "name": "الماسونية",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 76,
+     "quote": "الماسونية (وتُكتب أحيانًا البنّاؤون الأحرار) هي حركة تضم جماعات أخوية ترجع أصولها إلى النقابات الحرفية في العصور الوسطى التي كانت تجمع بنّائي الحجارة."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Freemasonry",
+     "name": "Freemasonry",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 72,
+     "quote": "Freemasonry (sometimes spelled Free-Masonry) consists of fraternal groups that trace their origins to medieval guilds of stonemasons. Freemasonry is considered the oldest existing secular fraternal…"
+    },
+    {
+     "url": "https://alimesroua.substack.com/p/aee",
+     "name": "الماسونية: بين الحقيقة التاريخية والأسطورة التآمرية",
+     "site": "alimesroua.substack.com",
+     "host": "alimesroua.substack.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 74,
+     "quote": "​تُعدّ الماسونية (أو البناؤون الأحرار) واحدة من أكثر المنظمات إثارة للجدل والفضول في التاريخ الحديث."
+    },
+    {
+     "url": "https://www.aljazeeramubasher.net/news/2024/11/15/%D8%A7%D9%84%D9%85%D8%A7%D8%B3%D9%88%D9%86%D9%8A%D8%A9-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AC%D8%AF%D9%84",
+     "name": "الماسونية.. تاريخ الحركة المثيرة للجدل وأهدافها بعيدا عن الأساطير",
+     "site": "الجزيرة مباشر",
+     "host": "aljazeeramubasher.net",
+     "lang": "ar",
+     "kind": "web",
+     "match": 68,
+     "quote": "يلتقي الماسونيون في “المحافل”، ويرتدون مآزر خاصة أثناء اجتماعاتهم، ولديهم طقوس ورموز خاصة، مثل الفرجار والزاوية اللذين يمثلان “الطبيعة الأخوية” للماسونية."
+    },
+    {
+     "url": "https://www.aljazeera.net/encyclopedia/2016/11/10/%D8%A7%D9%84%D9%85%D8%A7%D8%B3%D9%88%D9%86%D9%8A%D8%A9-%D8%AD%D8%B1%D9%83%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%B9%D9%85%D8%A7%D8%AF%D9%87%D8%A7-%D8%A7%D9%84%D8%BA%D9%85%D9%88%D8%B6",
+     "name": "الماسونية.. حركة عالمية عمادها الغموض والنفوذ",
+     "site": "الجزيرة نت",
+     "host": "aljazeera.net",
+     "lang": "ar",
+     "kind": "news",
+     "match": 60,
+     "quote": "العقوبة البدنية التقليدية التي تقع عليك -كما هو معروف من تاريخ الماسونية- هي قطع رقبتك من جذورها، إذا أفشيت سراً من أسرار البنائين الأحرار\"."
+    }
+   ]
   }
  },
- "updated": "2026-12-07T16:46:11.078Z"
+ "updated": "2026-12-07T17:01:42.950Z"
 }
