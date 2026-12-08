@@ -7038,12 +7038,33 @@
   },
   "14872": {
    "hash": "6d727871b93f",
-   "checked": "2026-11-23T20:24:22.860Z",
+   "checked": "2026-12-08T10:53:04.551Z",
    "queries": [
     "آينشتاين:",
     "أصحاب المصالح ألبرت آينشتاين الحروب وأصحاب 1932"
    ],
-   "sources": []
+   "sources": [
+    {
+     "url": "https://psychoanalysisinarabic.blogspot.com/2026/10/1932.html",
+     "name": "لماذا تستمر الحروب؟ فرويد و أينشتاين قراءة معاصرة لحوار 1932",
+     "site": "psychoanalysisinarabic.blogspot.com",
+     "host": "psychoanalysisinarabic.blogspot.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 67,
+     "quote": "أينشتاين يضعنا أمام مسؤولية بناء مؤسسات تستطيع تنظيم القوة وإخضاع القرارات السياسية لقواعد مشتركة و فرويد يذكرنا بأن القانون لا يعمل خارج الحياة النفسية، وأن التعبئة من أجل الحرب لا يمكن فهمها من خلال المصالح…"
+    },
+    {
+     "url": "https://www.ssrcaw.org/ar/show.art.asp?aid=852790",
+     "name": "لماذا الحرب؟ حول الرسائل المتبادلة بين فرويد واينشتاين",
+     "site": "ssrcaw.org",
+     "host": "ssrcaw.org",
+     "lang": "ar",
+     "kind": "web",
+     "match": 59,
+     "quote": "ان طرح اينشتاين الاساسي للخلاص من الحرب وويلاتها الذي يقدمه في رسالته الموجهة الى فرويد هو \" انشاء هيئة قضائية وتشريعية لتسوية النزاعات بين الدول، بموافقة دولية تلتزم كل الدول بالامتثال الى الاوامر التي…"
+    }
+   ]
   },
   "14873": {
    "hash": "0180beb622db",
@@ -12668,10 +12689,10 @@
   },
   "15211": {
    "hash": "320a75dd0da2",
-   "checked": "2026-11-23T22:02:15.093Z",
+   "checked": "2026-12-08T10:52:38.914Z",
    "queries": [
     "هل يمكن للإنسان أن يتحكم بمشاعره حقا أم أن مشاعره هي التي تتحكم به؟",
-    "تعابير الوجه عالم النفس بمشاعره تتحكم 1998"
+    "تعابير الوجه عالم النفس بمشاعره الموقف 1998"
    ],
    "sources": []
   },
@@ -12861,7 +12882,7 @@
   },
   "15223": {
    "hash": "57b0b72adda0",
-   "checked": "2026-11-23T21:47:39.254Z",
+   "checked": "2026-12-08T10:52:23.125Z",
    "queries": [
     "\" زرياب.. ابن بغداد الذي نحت اسمه على جدران إسبانيا",
     "القرن التاسع زرياب اسمه"
@@ -12901,7 +12922,7 @@
   },
   "15226": {
    "hash": "d09c06650a40",
-   "checked": "2026-11-23T21:47:25.749Z",
+   "checked": "2026-12-08T10:52:07.739Z",
    "queries": [
     "لماذا ارتبط الثعلب بالمكر عبر التاريخ؟",
     "الذكاء الفطري عبر التاريخ ارتبط الثعلب"
@@ -16045,7 +16066,68 @@
      "quote": "العقوبة البدنية التقليدية التي تقع عليك -كما هو معروف من تاريخ الماسونية- هي قطع رقبتك من جذورها، إذا أفشيت سراً من أسرار البنائين الأحرار\"."
     }
    ]
+  },
+  "15369": {
+   "hash": "a819a5179079",
+   "checked": "2026-12-08T10:51:52.474Z",
+   "queries": [
+    "نقار الخشب الروسي",
+    "دوغا نقار الخشب الروسي اوروبا السوفيتي 1976",
+    "Duga radar"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sigidwiki.com/wiki/Duga_radar",
+     "name": "Signal Identification Wiki",
+     "site": "sigidwiki.com",
+     "host": "sigidwiki.com",
+     "lang": "en",
+     "kind": "web",
+     "match": 97,
+     "quote": "Duga (Russian: Дуга́) Soviet over-the-horizon radar, now defunct"
+    },
+    {
+     "url": "https://nexttechworld.com/special-radio/duga-3-russian-woodpecker-oth-radar-history/",
+     "name": "Duga-3 “Russian Woodpecker”: History, Engineering & Over-the-Horizon Radar Explained",
+     "site": "NextTechWorld",
+     "host": "nexttechworld.com",
+     "lang": "en",
+     "kind": "web",
+     "match": 97,
+     "quote": "Discover the full story behind Duga-3, the Soviet “Russian Woodpecker” over-the-horizon radar. Learn how its massive HF array worked, why it interfered with global radio bands, and how it shaped modern…"
+    },
+    {
+     "url": "https://thedarkatlas.com/posts/duga-radar-woodpecker-ukraine",
+     "name": "Duga Radar: The Soviet Woodpecker Antenna Near Chernobyl",
+     "site": "thedarkatlas.com",
+     "host": "thedarkatlas.com",
+     "lang": "en",
+     "kind": "web",
+     "match": 97,
+     "quote": "Rising 150 metres above the forest near Chernobyl, the Duga radar's signal tapped across the world's shortwave radios from 1976 to 1989."
+    },
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%BA%D8%A7",
+     "name": "دوغا",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 79,
+     "quote": "ظهرت المنظومة دون سابق إندار، مع صوت نقري حاد توتره 10 هرتز، الأمر الذي دفع مستمعي الموجة القصيرة أن يطلقوا عليه اسماً مستعاراً هو «نقار الخشب الروسي»."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Duga_radar",
+     "name": "Duga radar",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 74,
+     "quote": "Duga (Russian: Дуга, lit. 'arc' or 'curve') was an over-the-horizon radar (OTH) system used in the Soviet Union as part of its early-warning radar network for missile defence. It operated from July 1976 to…"
+    }
+   ]
   }
  },
- "updated": "2026-12-08T00:03:27.210Z"
+ "updated": "2026-12-08T10:53:04.561Z"
 }
