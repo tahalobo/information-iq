@@ -4931,7 +4931,7 @@
   },
   "14759": {
    "hash": "e3c4af46b0c8",
-   "checked": "2026-11-24T00:47:30.774Z",
+   "checked": "2026-12-09T22:47:20.439Z",
    "queries": [
     "الرجل الذي مرت فوقه شاحنة!",
     "فوقه شاحنة استلقى جالين ملعب 1935"
@@ -4940,7 +4940,7 @@
   },
   "14760": {
    "hash": "c2f1f39439de",
-   "checked": "2026-11-24T00:46:57.207Z",
+   "checked": "2026-12-09T22:47:15.106Z",
    "queries": [
     "لأنه لم يرد لزوجته أن تعود إلى المنزل",
     "لزوجته المنزل وأغرق بأكملها يرغب"
@@ -4949,7 +4949,7 @@
   },
   "14761": {
    "hash": "2bbd8aa27b12",
-   "checked": "2026-11-24T00:46:39.207Z",
+   "checked": "2026-12-09T22:47:03.984Z",
    "queries": [
     "استغرقت 6 أشهر لتعلم الطيران وبعد أن تعلمت استأجرت مروحية وذهبت لتهريب زوجها من السجن",
     "سجن لا سانتيه الطيران تعلمت 1986"
@@ -5059,7 +5059,7 @@
   },
   "14766": {
    "hash": "d4fb667b5d03",
-   "checked": "2026-11-24T00:31:58.124Z",
+   "checked": "2026-12-09T22:46:53.904Z",
    "queries": [
     "أول صورة للقمر وواحدة من أشهر الصور الفلكية في التاريخ... كادت أن تضيع إلى الأبد!",
     "جون ويليام ويليام درابر صورة تضيع 1840"
@@ -5109,12 +5109,54 @@
   },
   "14768": {
    "hash": "0ffb15058dc8",
-   "checked": "2026-11-24T00:17:19.612Z",
+   "checked": "2026-12-09T22:46:39.766Z",
    "queries": [
     "لأول مرة.. إزالة الكروموسوم الزائد المرتبط بمتلازمة داون داخل المختبر",
-    "البحث العلمي إزالة الكروموسوم"
+    "عدم الانفصال البحث العلمي إزالة الكروموسوم",
+    "Nondisjunction"
    ],
-   "sources": []
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%AF%D9%85_%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%B5%D8%A7%D9%84",
+     "name": "عدم الانفصال",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 59,
+     "quote": "تعاني بعض النساء المصابات بمتلازمة تيرنر من تغير في الكروموسومات في بعض خلاياهن فقط، وهو ما يُعرف باسم الفسيفساء."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nondisjunction",
+     "name": "Nondisjunction",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 56,
+     "quote": "Nondisjunction is the failure of homologous chromosomes or sister chromatids to separate properly during cell division (mitosis/meiosis). There are three forms of nondisjunction: failure of a pair of…"
+    },
+    {
+     "url": "https://query.libretexts.org/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D9%83%D8%AA%D8%A7%D8%A8%3A_%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%AD%D9%8A%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D8%A7%D9%85_(OpenStax)/3%3A/13%3A_%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D9%87%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9_%D9%84%D9%84%D9%85%D9%8A%D8%B1%D8%A7%D8%AB/13.2%3A_%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3_%D8%A7%D9%84%D9%83%D8%B1%D9%88%D9%85%D9%88%D8%B3%D9%88%D9%85%D9%8A_%D9%84%D9%84%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8%D8%A7%D8%AA_%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+     "name": "13.2: الأساس الكروموسومي للاضطرابات الوراثية",
+     "site": "Global",
+     "host": "query.libretexts.org",
+     "lang": "ar",
+     "kind": "web",
+     "match": 52,
+     "quote": "تخيل إضافة كروموسوم يؤدي إلى متلازمة داون في محاكاة الفيديو هذه."
+    },
+    {
+     "url": "https://arabpsychology.com/dictionary/nondisjunction-chromosomal-basis/",
+     "name": "عدم الانفصال: اللغز الوراثي للاعتلالات النمائية",
+     "site": "عرب سايكلوجي",
+     "host": "arabpsychology.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 52,
+     "quote": "الانتقال الصبغي الروبرتسوني (Robertsonian Translocation): خلل هيكلي في الكروموسومات يحدث فيه التحام بين كروموسومين، ويؤدي إلى أعراض مشابهة لمتلازمة داون دون وجود صبغي حر مستقل."
+    }
+   ]
   },
   "14770": {
    "hash": "bff6e4394510",
@@ -16285,5 +16327,5 @@
    "sources": []
   }
  },
- "updated": "2026-12-09T22:32:24.257Z"
+ "updated": "2026-12-09T22:47:20.447Z"
 }
