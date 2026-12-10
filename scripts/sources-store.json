@@ -16412,7 +16412,38 @@
     "عرب بائدة شبه جزيرة العرب الأصليون بادوا"
    ],
    "sources": []
+  },
+  "15375": {
+   "hash": "8fee887d4821",
+   "checked": "2026-12-10T17:16:30.308Z",
+   "queries": [
+    "تقسيم العرب الباقية",
+    "قحطانيون العرب العاربة تقسيم الباقية",
+    "Qahtanite"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%AD%D8%B7%D8%A7%D9%86%D9%8A%D9%88%D9%86",
+     "name": "قحطانيون",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 66,
+     "quote": "ويزعمون إن يعرب بن قحطان الثانية أفصح لسانا من بني قحطان الأولى، قال الشرقي بن القطامي وابن الكلبي:«أول من تكلم بالعربية يعرب بن قحطان، وهي أفصح من الأولى عربية عاد وثمود والعماليق وطسم وجديس وبني يقطن ابن…"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Qahtanite",
+     "name": "Qahtanite",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 62,
+     "quote": "The Qahtanites (; Arabic: قَحْطَانِيون, romanized: Qaḥṭāniyyūn), also known as Banu Qahtan (Arabic: بنو قحطان), are Arabs believed to originate from modern-day Hadhramaut, Yemen. In Arab genealogy, they are…"
+    }
+   ]
   }
  },
- "updated": "2026-12-10T17:01:21.569Z"
+ "updated": "2026-12-10T17:16:30.309Z"
 }
