@@ -16483,7 +16483,67 @@
      "quote": "أشهر الأخطاء الإملائية في اللغة العربية عند كتابة الهمزة"
     }
    ]
+  },
+  "15378": {
+   "hash": "e52ca030f105",
+   "checked": "2026-12-11T13:16:34.262Z",
+   "queries": [
+    "قبلة يهوذا.. حين أصبحت القبلة رمزاً للخيانة!",
+    "يهوذا الإسخريوطي التاريخ المسيحي قبلة رمزا"
+   ],
+   "sources": [
+    {
+     "url": "https://www.youm7.com/story/2020/4/13/%D9%82%D8%A8%D9%84%D8%A9-%D9%8A%D9%87%D9%88%D8%B0%D8%A7-%D9%82%D8%B5%D8%A9-%D8%AA%D9%84%D9%85%D9%8A%D8%B0-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD-%D9%85%D9%86%D8%B0-%D9%83%D8%A7%D9%86-%D9%85%D9%86%D8%A7%D8%B6%D9%84%D8%A7-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86/4719635",
+     "name": "\"قبلة يهوذا\".. قصة تلميذ المسيح منذ كان مناضلا ضد الرومان إلى الخيانة",
+     "site": "اليوم السابع",
+     "host": "youm7.com",
+     "lang": "ar",
+     "kind": "news",
+     "match": 70,
+     "quote": "تعد \"قبلة يهوذا\" رواية شهيرة لـ الروائى الفرنسى أوبير برولونجو وتدور حول حياة يهوذا الأسخريوطى منذ بداية حياته فى رؤية تبريرية لما وصف فيما بعد بالخيانة الاأكبر فى التاريخ، أما فيما يخص حياة يسوع فالرواية تركز…"
+    },
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D9%8A%D9%87%D9%88%D8%B0%D8%A7_%D8%A7%D9%84%D8%A5%D8%B3%D8%AE%D8%B1%D9%8A%D9%88%D8%B7%D9%8A",
+     "name": "يهوذا الإسخريوطي",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 64,
+     "quote": "إن صلوات الاستعداد لاستقبال القربان المقدس تذكر أيضًا خيانة يهوذا: \"لن أكشف أسرارك لأعدائك، ولن أخونك بقبلة مثل يهوذا، بل مثل اللص على الصليب سوف أعترف بك\"."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Judas_Iscariot",
+     "name": "Judas Iscariot",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 60,
+     "quote": "Judas Iscariot (Biblical Greek: Ἰούδας Ἰσκαριώτης, romanized: Ioúdas Iskariṓtēs; c. 3 AD – c. 30 to 33 AD) was one of the original Twelve Apostles of Jesus Christ. Judas betrayed Jesus to the Sanhedrin in the…"
+    },
+    {
+     "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/01_A/A_244.html",
+     "name": "دائرة المعارف الكتابية المسيحية",
+     "site": "St-Takla.org",
+     "host": "st-takla.org",
+     "lang": "ar",
+     "kind": "web",
+     "match": 68,
+     "quote": "صورة: قبلة الخيانة، خيانة يهوذا الإسخريوطي ، ويظهر في"
+    },
+    {
+     "url": "https://coptcatholic.net/37363/",
+     "name": "يهوذا الإسخريوطي اللغز المحيّر في تاريخ المسيحية..واشهر قبلة خيانة",
+     "site": "coptcatholic.net",
+     "host": "coptcatholic.net",
+     "lang": "ar",
+     "kind": "web",
+     "match": 66,
+     "quote": "وحالما خرج يهوذا ذهب إلى رؤساء الكهنة وأتباعهم، وعندما جاء إلى يسوع في البستان، سلّم سيده بقبلة (مت 26: 47 – 50، مر 14: 43 و44، لو 22: 47، يو 18: 2 – 5)"
+    }
+   ]
   }
  },
- "updated": "2026-12-11T13:01:15.287Z"
+ "updated": "2026-12-11T13:16:34.262Z"
 }
