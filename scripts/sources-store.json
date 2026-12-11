@@ -16543,7 +16543,67 @@
      "quote": "وحالما خرج يهوذا ذهب إلى رؤساء الكهنة وأتباعهم، وعندما جاء إلى يسوع في البستان، سلّم سيده بقبلة (مت 26: 47 – 50، مر 14: 43 و44، لو 22: 47، يو 18: 2 – 5)"
     }
    ]
+  },
+  "15379": {
+   "hash": "5f2e5cbe0444",
+   "checked": "2026-12-11T17:16:37.131Z",
+   "queries": [
+    "العرب الباقية",
+    "عدنانيون العرب المستعربة إسماعيل إبراهيم"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%AF%D9%86%D8%A7%D9%86%D9%8A%D9%88%D9%86",
+     "name": "عدنانيون",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 58,
+     "quote": "قد ذكر النبي إبراهيم عليه السلام و قصته مع ابنه إسماعيل عليه السلام في قصيدة لأمية بن الصلت الثقفي :"
+    },
+    {
+     "url": "https://www.almerja.com/reading.php?idm=66453",
+     "name": "العرب الباقية (العرب العاربة)",
+     "site": "almerja.com",
+     "host": "almerja.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 67,
+     "quote": "كان من نسل قمعة بن الياس، عمرو بن لحي، اول من غير دين إسماعيل ابن إبراهيم عليهما السلام، ودعا العرب الى عبادة الاوثان(43)."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Adnanites",
+     "name": "Adnanites",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 55,
+     "quote": "The Adnanites (Arabic: عَدْنَانِيُّون, romanized: ʿadnāniyyūn) were a tribal confederation of the Ishmaelite Arabs who originated from the Hejaz. They trace their lineage back to Ishmael, son of the Islamic…"
+    },
+    {
+     "url": "https://www.cp.annajah.net/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B9%D8%B1%D8%A8%D8%A9-%D8%AC%D8%B0%D9%88%D8%B1-%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%88%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA-article-45321",
+     "name": "العرب المستعربة: جذور وتاريخ وشخصيات",
+     "site": "النجاح",
+     "host": "cp.annajah.net",
+     "lang": "ar",
+     "kind": "web",
+     "match": 66,
+     "quote": "العرب المستعربة أو العرب العدنانية هم فرع من العرب، يعود نسبهم إلى إسماعيل بن إبراهيم عليهما السلام، ويُعرَفون بهذا الاسم نظراً لاندماجهم مع العرب العاربة، القحطانيين، الذين كانوا السكان الأصليين في الجزيرة…"
+    },
+    {
+     "url": "https://islamqa.info/ar/answers/111121",
+     "name": "تقسيم العرب إلى عاربة ومستعربة",
+     "site": "Islam-QA",
+     "host": "islamqa.info",
+     "lang": "ar",
+     "kind": "web",
+     "match": 58,
+     "quote": "3- وأما العرب المستعربة أو المتعربة ، ويقال لهم \" العدنانيون \" ، أو \" النزاريون \" ، أو \" المعديون \" ، وهم من صلب سيدنا إسماعيل بن إبراهيم عليهما الصلاة والسلام ، الذي تزوج من رعلة الجرهمية ، فتعلم منهم العربية…"
+    }
+   ]
   }
  },
- "updated": "2026-12-11T17:01:15.675Z"
+ "updated": "2026-12-11T17:16:37.131Z"
 }
