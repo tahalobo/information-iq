@@ -1,22 +1,16 @@
 {
- "generated": "2026-12-11T03:31:31.188Z",
- "count": 16,
+ "generated": "2026-12-11T09:17:00.547Z",
+ "count": 10,
  "paths": [
-  "archive/page-3.html",
-  "archive/page-15.html",
-  "archive/page-18.html",
-  "archive/page-19.html",
-  "archive/page-20.html",
-  "archive/page-23.html",
-  "archive/page-24.html",
-  "archive/page-25.html",
-  "archive/page-26.html",
-  "archive/page-31.html",
-  "archive/page-33.html",
-  "archive/page-34.html",
-  "archive/page-35.html",
-  "archive/page-36.html",
-  "archive/page-37.html",
-  "post/games-59613.html"
+  "quiz.html",
+  "topic/ثقافة-وحضارة.html",
+  "topic/ثقافة-وحضارة-page-2.html",
+  "topic/ثقافة-وحضارة-page-3.html",
+  "topic/ثقافة-وحضارة-page-4.html",
+  "topic/ثقافة-وحضارة-page-5.html",
+  "topic/ثقافة-وحضارة-page-6.html",
+  "topic/ثقافة-وحضارة-page-7.html",
+  "archive/page-12.html",
+  "post/tg-15377.html"
  ]
 }
