@@ -16612,7 +16612,48 @@
     "بصيلات الشعر الأبحاث الطبية نوفمبر صينيون 2026"
    ],
    "sources": []
+  },
+  "15381": {
+   "hash": "9273e143a6af",
+   "checked": "2026-12-12T17:16:39.396Z",
+   "queries": [
+    "أنشأ الجيش الإمبراطوري الياباني وحدة سرية عُرفت باسم الوحدة 731",
+    "هاربن الجيش الإمبراطوري الياباني أنشأ وحدة",
+    "Harbin"
+   ],
+   "sources": [
+    {
+     "url": "https://www.chinahighlights.com/harbin/harbin-facts.htm",
+     "name": "Ice City Harbin: Attractions, Weather & History Guide",
+     "site": "China Highlights",
+     "host": "chinahighlights.com",
+     "lang": "en",
+     "kind": "web",
+     "match": 97,
+     "quote": "Get the important Harbin facts covering Harbin’s location, Ice and Snow Festival, tourism, history, climate, population, languages, transport, etc."
+    },
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%B1%D8%A8%D9%86",
+     "name": "هاربن",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 60,
+     "quote": "شاركت الوحدة 731 والوحدات التابعة لها (الوحدة 1644 والوحدة 100 من بين آخرين) في البحث والتطوير والنشر التجريبي لأسلحة الحرب البيولوجية التي تخلق الأوبئة في هجمات ضد السكان الصينيين (المدنيين والعسكريين) طوال…"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Harbin",
+     "name": "Harbin",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 56,
+     "quote": "Harbin or Hā'ěrbīn is the capital and largest city of Heilongjiang, China, and the second largest urban population (after Shenyang, Liaoning province) and the largest metropolitan population (urban and rural…"
+    }
+   ]
   }
  },
- "updated": "2026-12-12T17:01:11.201Z"
+ "updated": "2026-12-12T17:16:39.397Z"
 }
