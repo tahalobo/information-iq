@@ -1,7 +1,16 @@
 {
- "generated": "2026-12-12T08:16:22.252Z",
- "count": 18,
+ "generated": "2026-12-12T08:47:28.664Z",
+ "count": 28,
  "paths": [
+  "topic/index.html",
+  "topic/أخبار-العراق-والعالم.html",
+  "topic/أخبار-العراق-والعالم-page-2.html",
+  "topic/أخبار-العراق-والعالم-page-3.html",
+  "topic/العراق.html",
+  "topic/العراق-page-2.html",
+  "topic/العراق-page-3.html",
+  "topic/العراق-page-4.html",
+  "archive/",
   "archive/page-12.html",
   "archive/page-15.html",
   "archive/page-17.html",
@@ -19,6 +28,7 @@
   "archive/page-36.html",
   "archive/page-38.html",
   "archive/page-39.html",
-  "archive/page-40.html"
+  "archive/page-40.html",
+  "post/news-125831.html"
  ]
 }
