@@ -16755,7 +16755,38 @@
      "quote": "يبحث ميليه عن الموقع المثالي لرسم خلفية لوحة \"أوفيليا\"."
     }
    ]
+  },
+  "15383": {
+   "hash": "d21affb49ca5",
+   "checked": "2026-12-13T17:16:43.876Z",
+   "queries": [
+    "أعلنت شركة التكنولوجيا الحيوية الأمريكية Radical Numerics عن استخدام فيروسات Radical Numerics",
+    "تقانة حيوية التكنولوجيا الحيوية شركة فيروسات 2026",
+    "Biotechnology Radical Numerics"
+   ],
+   "sources": [
+    {
+     "url": "https://www.aol.com/articles/radical-numerics-launches-omnii-1-162200000.html",
+     "name": "Radical Numerics Launches Omnii-1, a New Generation of Biological AI, as First AI-Designed Phage Therapy…",
+     "site": "AOL.com",
+     "host": "aol.com",
+     "lang": "en",
+     "kind": "web",
+     "match": 85,
+     "quote": "Radical Numerics, an AI research lab building general biological intelligence, today launched Omnii-1, a biological AI model that learns across DNA, RNA, proteins and other molecular data ..."
+    },
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%82%D8%A7%D9%86%D8%A9_%D8%AD%D9%8A%D9%88%D9%8A%D8%A9",
+     "name": "تقانة حيوية",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 51,
+     "quote": "تستخدم الكائنات الدقيقة (خاصة البكتريا والفيروسات) على نطاق واسع في مشروعات التكنولوجيا حيوية على سبيل المثال:"
+    }
+   ]
   }
  },
- "updated": "2026-12-13T17:01:27.782Z"
+ "updated": "2026-12-13T17:16:43.877Z"
 }
