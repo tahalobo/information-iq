@@ -1,8 +1,11 @@
 {
- "generated": "2026-12-13T14:46:50.118Z",
- "count": 18,
+ "generated": "2026-12-13T15:01:29.971Z",
+ "count": 24,
  "paths": [
+  "topic/أخبار-الرياضة.html",
+  "topic/كرة-القدم.html",
   "topic/السياسة-العراقية.html",
+  "archive/page-7.html",
   "archive/page-11.html",
   "archive/page-13.html",
   "archive/page-15.html",
@@ -19,6 +22,9 @@
   "archive/page-34.html",
   "archive/page-36.html",
   "archive/page-37.html",
-  "archive/page-40.html"
+  "archive/page-40.html",
+  "post/sport-267517.html",
+  "post/news-125889.html",
+  "post/news-125884.html"
  ]
 }
