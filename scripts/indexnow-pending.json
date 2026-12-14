@@ -1,10 +1,7 @@
 {
- "generated": "2026-12-14T08:01:34.463Z",
- "count": 24,
+ "generated": "2026-12-14T08:16:55.614Z",
+ "count": 20,
  "paths": [
-  "topic/index.html",
-  "topic/أخبار-الرياضة.html",
-  "archive/",
   "archive/page-11.html",
   "archive/page-15.html",
   "archive/page-16.html",
@@ -24,7 +21,6 @@
   "archive/page-37.html",
   "archive/page-39.html",
   "archive/page-40.html",
-  "archive/page-41.html",
-  "post/sport-267732.html"
+  "archive/page-41.html"
  ]
 }
