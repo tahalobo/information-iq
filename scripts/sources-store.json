@@ -16826,7 +16826,68 @@
     "التهاب الكبد التقدم العلمي أمريكيون تجارب 1955"
    ],
    "sources": []
+  },
+  "15387": {
+   "hash": "03857b89e7f7",
+   "checked": "2026-12-14T17:16:43.817Z",
+   "queries": [
+    "تعرف هذه الحالة طبياً باسم التعرّق الدموي (Hematohidrosis) Hematohidrosis",
+    "دم الأوعية الدموية الحالة طبيا",
+    "Blood Hematohidrosis"
+   ],
+   "sources": [
+    {
+     "url": "https://www.medicalnewstoday.com/articles/319110",
+     "name": "Hematidrosis (sweating blood): Causes and treatments",
+     "site": "medicalnewstoday.com",
+     "host": "medicalnewstoday.com",
+     "lang": "en",
+     "kind": "web",
+     "match": 97,
+     "quote": "Hematidrosis is a very rare and unusual medical symptom of various conditions, where a person appears to sweat blood. It happens when small blood vessels rupture, usually around the forehead, nose, and places…"
+    },
+    {
+     "url": "https://www.webmd.com/a-to-z-guides/hematidrosis-hematohidrosis",
+     "name": "Hematidrosis?",
+     "site": "WebMD",
+     "host": "webmd.com",
+     "lang": "en",
+     "kind": "science",
+     "match": 85,
+     "quote": "&quot;Sweating blood&quot; is a rare -- but real -- medical condition. Learn why hematidrosis happens and what doctors can do about it."
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2810702/",
+     "name": "A RARE CLINICAL PHENOMENON",
+     "site": "pmc.ncbi.nlm.nih.gov",
+     "host": "pmc.ncbi.nlm.nih.gov",
+     "lang": "en",
+     "kind": "science",
+     "match": 85,
+     "quote": "Hematohidrosis is a very rare condition of sweating blood. A case of hematohidrosis is reported. There are only few reports in the literature. Keywords: Hematohidrosis, blood, sweat, heperhidrosis"
+    },
+    {
+     "url": "https://dermnetnz.org/topics/haematohidrosis",
+     "name": "Haematohidrosis",
+     "site": "DermNet®",
+     "host": "dermnetnz.org",
+     "lang": "en",
+     "kind": "web",
+     "match": 85,
+     "quote": "Haematohidrosis, Hemidrosis, Haematidrosis, Hematidrosis, Hematohidrosis, Hemotidrosis, Bloody sweat, Haematofolliculohidrosis. Authoritative facts from DermNet New Zealand."
+    },
+    {
+     "url": "https://haeat.com/40520/%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D9%88%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%85%D9%88%D9%8A%D8%A9-7-%D8%A3%D8%B9%D8%B1%D8%A7%D8%B6%D8%8C-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8%D8%8C/",
+     "name": "7 أعراض، أسباب، وطرق علاج",
+     "site": "حياة | HAEAT",
+     "host": "haeat.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 69,
+     "quote": "تأثير التهاب الأوعية الدموية على الصحة النفسية وجودة الحياة"
+    }
+   ]
   }
  },
- "updated": "2026-12-14T17:01:26.874Z"
+ "updated": "2026-12-14T17:16:43.818Z"
 }
