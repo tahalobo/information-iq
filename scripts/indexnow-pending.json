@@ -1,27 +1,14 @@
 {
- "generated": "2026-12-15T09:02:25.542Z",
- "count": 21,
+ "generated": "2026-12-15T09:16:54.413Z",
+ "count": 8,
  "paths": [
-  "quiz.html",
-  "topic/طبيعة-وغرائب.html",
-  "topic/طبيعة-وغرائب-page-2.html",
-  "topic/طبيعة-وغرائب-page-3.html",
-  "topic/الولايات-المتحدة.html",
-  "archive/page-12.html",
-  "archive/page-18.html",
-  "archive/page-19.html",
-  "archive/page-22.html",
-  "archive/page-24.html",
-  "archive/page-28.html",
-  "archive/page-29.html",
-  "archive/page-30.html",
-  "archive/page-31.html",
-  "archive/page-33.html",
-  "archive/page-35.html",
-  "archive/page-36.html",
-  "archive/page-37.html",
-  "archive/page-39.html",
-  "archive/page-41.html",
-  "post/tg-15389.html"
+  "topic/أخبار-الأفلام.html",
+  "topic/أخبار-الأفلام-page-2.html",
+  "topic/أخبار-الأفلام-page-3.html",
+  "topic/كرة-القدم.html",
+  "archive/page-6.html",
+  "archive/page-14.html",
+  "post/sport-267767.html",
+  "post/movies-44888.html"
  ]
 }
