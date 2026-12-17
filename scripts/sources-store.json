@@ -9945,16 +9945,38 @@
   },
   "15006": {
    "hash": "e93300f077c7",
-   "checked": "2026-12-03T01:32:26.652Z",
+   "checked": "2026-12-17T01:47:18.359Z",
    "queries": [
     "اليوم الذي فقدت فيه بغداد جزءًا من ذاكرتها إلى الأبد",
-    "المتحف الوطني العراقي تاريخ العراق فقدت بغداد 2003"
+    "المتحف العراقي المتحف الوطني العراقي فقدت بغداد 2003",
+    "Iraq Museum"
    ],
-   "sources": []
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A",
+     "name": "المتحف العراقي",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 67,
+     "quote": "وانتقد وزير الثقافة والاتصال الفرنسي جان جاك اياغون القوات الأمريكية والبريطانية لعدم حمايتها المتحف الوطني العراقي ومكتبة بغداد من السرقة والنهب والحرق، واكتفائها بحماية آبار النفط."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Iraq_Museum",
+     "name": "Iraq Museum",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 63,
+     "quote": "The Iraq Museum (Arabic: المتحف العراقي)  is the national museum of Iraq, located in Baghdad. The Iraq Museum contains relics from the Mesopotamian, Abbasid, and Persian civilizations. It was looted during and…"
+    }
+   ]
   },
   "15007": {
    "hash": "5a9543b4db75",
-   "checked": "2026-12-03T01:32:16.948Z",
+   "checked": "2026-12-17T01:47:11.457Z",
    "queries": [
     "اكتشاف أكبر نافورة مائية في المجموعة الشمسية!",
     "تلسكوب جيمس ويب الفضائي جيمس ويب نافورة مائية"
@@ -9963,7 +9985,7 @@
   },
   "15009": {
    "hash": "4b1816d6e4e3",
-   "checked": "2026-12-03T01:32:01.340Z",
+   "checked": "2026-12-17T01:46:52.536Z",
    "queries": [
     "هل يوجد فعلا نهر تحت البحر؟",
     "كبريتيد الهيدروجين تيارات مائية سينوتي المكسيك"
@@ -9972,7 +9994,7 @@
   },
   "15010": {
    "hash": "ee22a3455c1b",
-   "checked": "2026-12-03T01:31:43.673Z",
+   "checked": "2026-12-17T01:46:26.962Z",
    "queries": [
     "لماذا نشعر بأن الهاتف يهتز وهو لم يهتز؟",
     "عدم وجود نشعر الهاتف"
@@ -17003,5 +17025,5 @@
    ]
   }
  },
- "updated": "2026-12-17T01:31:11.447Z"
+ "updated": "2026-12-17T01:47:18.359Z"
 }
