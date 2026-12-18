@@ -1,7 +1,9 @@
 {
- "generated": "2026-12-18T07:02:00.643Z",
- "count": 16,
+ "generated": "2026-12-18T07:17:08.734Z",
+ "count": 19,
  "paths": [
+  "topic/أخبار-الرياضة.html",
+  "topic/كرة-القدم.html",
   "archive/page-16.html",
   "archive/page-19.html",
   "archive/page-22.html",
@@ -17,6 +19,7 @@
   "archive/page-37.html",
   "archive/page-39.html",
   "archive/page-41.html",
-  "archive/page-42.html"
+  "archive/page-42.html",
+  "post/sport-268194.html"
  ]
 }
