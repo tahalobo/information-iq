@@ -1,10 +1,15 @@
 {
- "generated": "2026-12-20T06:17:03.129Z",
- "count": 19,
+ "generated": "2026-12-20T06:31:37.670Z",
+ "count": 26,
  "paths": [
+  "topic/index.html",
+  "topic/أخبار-الألعاب.html",
+  "topic/أخبار-الألعاب-page-2.html",
+  "topic/أخبار-الألعاب-page-3.html",
+  "topic/أخبار-الألعاب-page-4.html",
+  "archive/",
   "archive/page-19.html",
   "archive/page-20.html",
-  "archive/page-21.html",
   "archive/page-23.html",
   "archive/page-24.html",
   "archive/page-25.html",
@@ -15,11 +20,13 @@
   "archive/page-30.html",
   "archive/page-31.html",
   "archive/page-33.html",
-  "archive/page-34.html",
-  "archive/page-35.html",
   "archive/page-36.html",
   "archive/page-37.html",
-  "archive/page-42.html",
-  "archive/page-44.html"
+  "archive/page-39.html",
+  "archive/page-40.html",
+  "archive/page-43.html",
+  "archive/page-44.html",
+  "post/games-60147.html",
+  "post/news-126279.html"
  ]
 }
