@@ -17262,7 +17262,66 @@
      "quote": "في الخمسينيات ارتدى الممثل الأميركي \"مارلون براندو\" الجينز الأزرق في دوره في فيلم \"البري\" ما جذب المراهقين لارتداء الجينز."
     }
    ]
+  },
+  "15406": {
+   "hash": "7d6131f634a3",
+   "checked": "2026-12-20T09:01:33.955Z",
+   "queries": [
+    "هاروت وماروت… سرّ الملكين في أرض بابل"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%B1%D9%88%D8%AA_%D9%88%D9%85%D8%A7%D8%B1%D9%88%D8%AA",
+     "name": "هاروت وماروت",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 74,
+     "quote": "هاروت وماروت هما ملكان من السماء مذكوران في القرآن نزلا في أرض بابل، وأُنزِل عليهما السحر بإذن الله؛ امتحاناً وابتلاءً للناس وكانا قبل أن يعلما الناس السحر، يقولان لهم أنهما فتنة فلا تكفروا."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Harut_and_Marut",
+     "name": "Harut and Marut",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 69,
+     "quote": "Harut and Marut (Arabic: هَارُوْت وَمَارُوْت, romanized: Hārūt wa-Mārūt) are a pair of angels mentioned in the Quran Surah 2:102, who teach the arts of sorcery (siḥr) in Babylon. According to Islamic…"
+    },
+    {
+     "url": "https://mumenah.com/harut-marut-story-tafsir",
+     "name": "قصة هاروت وماروت: بين الرواية القرآنية والتفسير الصحيح",
+     "site": "mumenah",
+     "host": "mumenah.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 80,
+     "quote": "هاروت وماروت ببابل كانا بمثابة مدرستين للتحذير ؛ يعلّمان الناس حقيقة السحر مع التنبيه أنه فتنة وكفر ، ولم يكونا داعيين إلى السحر ولا واقعين في معصية."
+    },
+    {
+     "url": "https://proarab.com/%D9%87%D8%A7%D8%B1%D9%88%D8%AA-%D9%88%D9%85%D8%A7%D8%B1%D9%88%D8%AA/",
+     "name": "قصة هاروت وماروت الملكين اللذين أنزلهما الله إلى الأرض",
+     "site": "برو عرب",
+     "host": "proarab.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 74,
+     "quote": "ما هو تفسير وما أنزل على الملكين ببابل هاروت وماروت؟"
+    },
+    {
+     "url": "https://qissahapp.com/ar/stories/harut-and-marut",
+     "name": "قصة هاروت وماروت: ملكان علّما السحر في بابل",
+     "site": "Qissah",
+     "host": "qissahapp.com",
+     "lang": "ar",
+     "kind": "web",
+     "match": 71,
+     "quote": "كان اسماهما هاروت وماروت، وقد أرسلهما الله إلى مدينة بابل القديمة، لا لينشرا الفساد، بل ليكونا ابتلاءً لأهلها."
+    }
+   ]
   }
  },
- "updated": "2026-12-20T08:46:20.613Z"
+ "updated": "2026-12-20T09:01:33.956Z"
 }
