@@ -17321,7 +17321,67 @@
      "quote": "كان اسماهما هاروت وماروت، وقد أرسلهما الله إلى مدينة بابل القديمة، لا لينشرا الفساد، بل ليكونا ابتلاءً لأهلها."
     }
    ]
+  },
+  "15407": {
+   "hash": "e56665c3f77d",
+   "checked": "2026-12-20T17:02:14.361Z",
+   "queries": [
+    "ناحوم… النبي الذي تنبّأ بسقوط نينوى",
+    "نينوى التاريخ القديم ناحوم تنبأ"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%8A%D9%86%D9%88%D9%89",
+     "name": "نينوى",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 68,
+     "quote": "كانت نينوى كما ذكر في الكتاب المقدس العاصمة المزدهرة للإمبراطورية الآشورية وموطن الملك سنحاريب ملك آشور الذي قتل على يدي ابنيه، وفي سفر ناحوم الذي شجبت فيه مدينة نينوى وتنبأت بالخراب والدمار المطلق للمدينة،…"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Nineveh",
+     "name": "Nineveh",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 64,
+     "quote": "Nineveh was an ancient Near Eastern city of Upper Mesopotamia, located in the modern-day city of Mosul in northern Iraq. It is located on the eastern bank of the Tigris River and was the capital and largest…"
+    },
+    {
+     "url": "https://alfallujah.tv/%D8%B3%D9%82%D9%88%D8%B7-%D9%86%D9%8A%D9%86%D9%88%D9%89-%D9%88%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A2%D8%B4%D9%88/",
+     "name": "سقوط نينوى عام 612 قبل الميلاد.. كيف انتهت عاصمة الإمبراطورية الآشورية؟",
+     "site": "قناة الفلوجة | Alfallujah Tv",
+     "host": "alfallujah.tv",
+     "lang": "ar",
+     "kind": "web",
+     "match": 73,
+     "quote": "ويربط النص الكتابي هذا السقوط بنبوءة النبي ناحوم، الذي تنبأ بدمار نينوى، فيما تقدم السجلات التاريخية القديمة تفاصيل عن الحصار والمعارك التي سبقت انهيارها."
+    },
+    {
+     "url": "https://www.gotquestions.org/Arabic/Arabic-Nineveh-destroyed.html",
+     "name": "متى وكيف دُمِّرت نينوى؟",
+     "site": "GotQuestions.org/Arabic",
+     "host": "gotquestions.org",
+     "lang": "ar",
+     "kind": "web",
+     "match": 56,
+     "quote": "GotQuestions.org > عربى > أسئلة تفسير الكتاب المقدس > تدمير نينوى، نبوة ناحوم، سقوط آشور"
+    },
+    {
+     "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/25_N/N_008.html",
+     "name": "دائرة المعارف الكتابية المسيحية",
+     "site": "St-Takla.org",
+     "host": "st-takla.org",
+     "lang": "ar",
+     "kind": "web",
+     "match": 54,
+     "quote": "ولم تكن هذه التسمية بسبب صِغَرْ شأن هؤلاء الأنبياء، وإنما لِقِصَر نبواتهم"
+    }
+   ]
   }
  },
- "updated": "2026-12-20T16:46:44.307Z"
+ "updated": "2026-12-20T17:02:14.362Z"
 }
