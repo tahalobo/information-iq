@@ -5,7 +5,7 @@
   "minEventLength": 60,
   "firstRunPages": 40,
   "updatePages": 3,
-  "maxPosts": 1000,
+  "maxPosts": 100000,
   "downloadImages": true,
   "maxImagesPerPost": 4,
   "skipForwarded": false,

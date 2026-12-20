@@ -18,6 +18,10 @@ on:
         description: "عدد الصفحات المطلوب سحبها (كل صفحة ≈ 20 منشوراً)"
         required: false
         default: "3"
+      since:
+        description: "استرجاع منشورات الفروع القديمة حتى هذا التاريخ (مثل 2026-11-11)، اتركه فارغاً للتحديث العادي"
+        required: false
+        default: ""
 
 # أقل امتياز: لا صلاحيات افتراضية؛ كل مهمة تأخذ ما تحتاجه فقط (أسفل)
 permissions: {}
@@ -29,7 +33,8 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # الاسترجاع (since) يسحب آلاف المنشورات فيحتاج وقتاً أطول؛ التحديث العادي يكمل في دقائق
+    timeout-minutes: 90
     # هذه المهمة تعالج محتوى غير موثوق (منشورات القنوات): تكتب في المستودع فقط، ولا تملك صلاحية النشر
     permissions:
       contents: write
@@ -69,7 +74,16 @@ jobs:
       - name: Fetch & filter the branch channels
         if: github.event_name != 'push'
         continue-on-error: true
-        run: node scripts/branches-sync.mjs
+        timeout-minutes: 70
+        env:
+          SINCE_INPUT: ${{ github.event.inputs.since }}
+        run: |
+          if [ -n "$SINCE_INPUT" ]; then
+            case "$SINCE_INPUT" in [0-9][0-9][0-9][0-9]-[0-1][0-9]-[0-3][0-9]) ;; *) echo "since يجب أن يكون تاريخاً مثل 2026-11-11"; exit 1;; esac
+            node scripts/branches-sync.mjs --since "$SINCE_INPUT"
+          else
+            node scripts/branches-sync.mjs
+          fi
 
       # مجموع مشتركي القنوات السبع على تليغرام (الرقم الذي يعرضه الموقع بدل متابعي إنستغرام)
       - name: Count Telegram subscribers

@@ -145,27 +145,34 @@ async function main() {
     const store = existsSync(file) ? JSON.parse(await fs.readFile(file, "utf8")) : { channel: b.channel, posts: {} };
     const skipNet = flag("--reclassify") || (only && only !== b.key);
     if (!skipNet) {
-      const pages = +opt("--pages", Object.keys(store.posts).length ? cfg.updatePages : cfg.firstRunPages);
+      // --since 2026-11-11: page back until that date (backfill), capped by --max-pages
+      const since = opt("--since");
+      const pages = since ? +opt("--max-pages", 3000) : +opt("--pages", Object.keys(store.posts).length ? cfg.updatePages : cfg.firstRunPages);
       let before = null, got = 0, fresh = 0;
       for (let p = 0; p < pages; p++) {
         let html; try { html = await fetchPage(b.channel, before); } catch (e) { console.log(`  ⚠ ${b.short}: ${e.message}`); break; }
         const list = parsePage(html, b.channel); if (!list.length) break;
         for (const x of list) { if (!store.posts[x.id]) fresh++; store.posts[x.id] = { ...store.posts[x.id], ...x, firstSeen: store.posts[x.id]?.firstSeen || new Date().toISOString() }; got++; }
         before = Math.min(...list.map((x) => x.id));
-        process.stdout.write(`\r${b.short}: صفحة ${p + 1}/${pages} · ${got} منشور · جديد ${fresh}   `);
-        if (before <= 1) break; await sleep(900);
+        const oldest = list.map((x) => x.date || "").filter(Boolean).sort()[0] || "";
+        process.stdout.write(`${since ? "\n" : "\r"}${b.short}: صفحة ${p + 1}/${since ? "…" : pages} · ${got} منشور · جديد ${fresh}${since ? ` · وصلنا ${oldest.slice(0, 10)}` : ""}   `);
+        if (before <= 1 || (since && oldest && oldest.slice(0, 10) < since)) break;
+        await sleep(since ? 600 : 900);
       }
       process.stdout.write("\n");
     }
-    // keep the newest maxPosts, judge oldest first so the original of a repost wins
-    const kept = Object.values(store.posts).sort((a, x) => x.id - a.id).slice(0, cfg.maxPosts);
-    store.posts = Object.fromEntries(kept.map((p) => [p.id, p]));
+    // a post once shown on the site stays forever (its page, link and images never expire);
+    // only the raw messages that were never accepted are trimmed to the newest maxPosts.
+    // A busy channel (live match commentary) sends hundreds a day, so a plain "newest N" cut erased yesterday's news.
+    // Everything stored is judged first (a backfill brings thousands of old messages), then the trim runs.
+    const kept = Object.values(store.posts).sort((a, x) => x.id - a.id);
     const counts = {}; let shown = 0; const rows = [];
     for (const p of [...kept].sort((a, x) => a.id - x.id)) {
       const r = judge(p, b, cfg, seen);
       const why = r.ok ? "مقبول" : r.why.split(":")[0].replace(/\s*\(.*$/, "");
       counts[why] = (counts[why] || 0) + 1;
       if (report === "*" || report === b.key) rows.push(`${p.id}\t${r.ok ? "✓" : "✗"} ${r.ok ? "" : r.why}\t${clip((r.ok ? r.title : cleanBranchText(p.text) || "").replace(/\n/g, " "), 90)}`);
+      if (r.ok) p.ok = true; else delete p.ok;
       if (!r.ok) continue;
       shown++;
       const id = `${b.key}-${p.id}`;
@@ -184,6 +191,8 @@ async function main() {
         image: images[0] || thumb || null, images: images.length, media: p.video ? "video" : images.length > 1 ? "album" : images.length ? "photo" : "text",
         video: p.video ? { duration: p.video.duration } : null, views: p.views || 0, len: r.text.length, tags: hashtags(p.text || "") });
     }
+    const recent = new Set(kept.slice(0, cfg.maxPosts).map((p) => p.id));
+    store.posts = Object.fromEntries(kept.filter((p) => recent.has(p.id) || p.ok).map((p) => [p.id, p]));
     await fs.writeFile(file, JSON.stringify(store));
     branches.push({ key: b.key, channel: b.channel, name: b.name, short: b.short, icon: b.icon, c1: b.c1, c2: b.c2, desc: b.desc, count: shown, url: `https://t.me/${b.channel}` });
     console.log(`✔ ${b.name}: ${shown} خبر معروض من ${kept.length} · ${Object.entries(counts).sort((a, x) => x[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(" · ")}`);
