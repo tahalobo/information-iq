@@ -42,7 +42,11 @@ jobs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
       # الـ actions مثبّتة برقم الـ commit (SHA) لا بالوسم: الوسم يمكن تحريكه إلى كود آخر، والـ SHA لا. Dependabot يحدّثها.
+      # آخر main لحظة بدء المهمة (لا الـ commit الذي أطلق التشغيل): التشغيلات تنتظر بعضها في الطابور،
+      # فالبدء من نسخة قديمة يجعل رفع النتيجة يتعارض مع ما رفعه التشغيل السابق ويضيع العمل كله
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
 
       # رابط الموقع: من متغير المستودع SITE_URL إن وُجد (للدومين الخاص)، وإلا رابط GitHub Pages
       - name: Resolve site URL
