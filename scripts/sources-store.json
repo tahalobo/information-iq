@@ -17381,7 +17381,38 @@
      "quote": "ولم تكن هذه التسمية بسبب صِغَرْ شأن هؤلاء الأنبياء، وإنما لِقِصَر نبواتهم"
     }
    ]
+  },
+  "15409": {
+   "hash": "0269b4764bf7",
+   "checked": "2026-12-21T17:17:13.373Z",
+   "queries": [
+    "تمكن نموذج ذكاء اصطناعي من تحليل السجلات والبيانات الطبية واكتشاف أنماط دقيقة",
+    "تطبيقات الذكاء الاصطناعي ذكاء اصطناعي تطور نموذج",
+    "Applications of artificial intelligence"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA_%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+     "name": "تطبيقات الذكاء الاصطناعي",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 58,
+     "quote": "يستخدم الذكاء الاصطناعي في علم الفلك لتحليل الكميات المتزايدة من البيانات المتاحة والتطبيقات، وخاصة في مجالات \"التصنيف، والانحدار، والتجميع، والتنبؤ، والتوليد، والاكتشاف، وتطوير رؤى علمية جديدة\"."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence",
+     "name": "Applications of artificial intelligence",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 55,
+     "quote": "Artificial intelligence (AI) and its subfields have been used in applications throughout industry and academia. Machine learning has been used for various scientific and commercial purposes, including language…"
+    }
+   ]
   }
  },
- "updated": "2026-12-21T17:01:58.835Z"
+ "updated": "2026-12-21T17:17:13.374Z"
 }
