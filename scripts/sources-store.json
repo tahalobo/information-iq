@@ -17452,7 +17452,38 @@
     "الكائنات الحية أسواق الخضروات"
    ],
    "sources": []
+  },
+  "15414": {
+   "hash": "5a03386e507b",
+   "checked": "2026-12-23T09:17:07.845Z",
+   "queries": [
+    "ابتكر باحثون طريقة علمية جديدة لتحويل البلاستيك المستخدم في صناعة زجاجات المياه",
+    "لدائن طريقة علمية البلاستيك المستخدم",
+    "Plastic"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D8%AF%D8%A7%D8%A6%D9%86",
+     "name": "لدائن",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 54,
+     "quote": "تشمل صناعة البلاستيك الإنتاج العالمي والتركيب التحويلوبيع المنتجات البلاستيكية، وعلى الرغم من أن الشرق الأوسط وروسيا ينتجان معظم المواد الخام البتروكيماوية المطلوبة، يتركز إنتاج البلاستيك في شرق آسيا وفي الدول…"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Plastic",
+     "name": "Plastic",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 51,
+     "quote": "Plastics are a wide range of synthetic or semisynthetic materials composed primarily of polymers. Their defining characteristic, plasticity, allows them to be molded, extruded, or pressed into a diverse range…"
+    }
+   ]
   }
  },
- "updated": "2026-12-23T09:01:25.784Z"
+ "updated": "2026-12-23T09:17:07.846Z"
 }
