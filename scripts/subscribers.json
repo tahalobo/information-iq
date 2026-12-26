@@ -3,39 +3,39 @@
     "info": {
       "channel": "informationss_iq",
       "subscribers": 19705,
-      "at": "2026-12-26T11:16:20.708Z"
+      "at": "2026-12-26T11:31:23.663Z"
     },
     "news": {
       "channel": "newss_iq",
-      "subscribers": 83105,
-      "at": "2026-12-26T11:16:21.246Z"
+      "subscribers": 83106,
+      "at": "2026-12-26T11:31:24.219Z"
     },
     "games": {
       "channel": "gamersss_iq",
       "subscribers": 8577,
-      "at": "2026-12-26T11:16:21.777Z"
+      "at": "2026-12-26T11:31:24.766Z"
     },
     "music": {
       "channel": "mussic_iq",
       "subscribers": 2168,
-      "at": "2026-12-26T11:16:22.333Z"
+      "at": "2026-12-26T11:31:25.324Z"
     },
     "anime": {
       "channel": "anime_iq3",
       "subscribers": 4022,
-      "at": "2026-12-26T11:16:22.867Z"
+      "at": "2026-12-26T11:31:25.873Z"
     },
     "sport": {
       "channel": "sportts_iq",
       "subscribers": 43762,
-      "at": "2026-12-26T11:16:23.404Z"
+      "at": "2026-12-26T11:31:26.428Z"
     },
     "movies": {
       "channel": "moviess_iq",
       "subscribers": 22002,
-      "at": "2026-12-26T11:16:23.934Z"
+      "at": "2026-12-26T11:31:26.974Z"
     }
   },
-  "total": 183341,
-  "updated": "2026-12-26T11:16:24.335Z"
+  "total": 183342,
+  "updated": "2026-12-26T11:31:27.375Z"
 }
