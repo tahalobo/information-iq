@@ -18032,7 +18032,47 @@
      "quote": "الوسوم دي بيرز الألماس خاتم الخطوبة التسويق الاحتكار الألماس الدموي"
     }
    ]
+  },
+  "15454": {
+   "hash": "6ff5c9cedc63",
+   "checked": "2026-12-29T09:17:08.425Z",
+   "queries": [
+    "مكتبة دار العلم او المكتبة السابورية",
+    "مكتبة سابور بهاء الدولة الأوقاف خزانة"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%AA%D8%A8%D8%A9_%D8%B3%D8%A7%D8%A8%D9%88%D8%B1",
+     "name": "مكتبة سابور",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 80,
+     "quote": ""
+    },
+    {
+     "url": "https://www.aletihad.ae/article/33387/2019/%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%C2%AB%D8%B3%D8%A7%D8%A8%D9%88%D8%B1%C2%BB-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF--%D9%85%D8%B1%D9%83%D8%B2-%D8%AB%D9%82%D8%A7%D9%81%D9%8A-%D9%88%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1",
+     "name": "مكتبة «سابور» في بغداد مركز ثقافي وملتقى العلماء",
+     "site": "مركز الاتحاد للأخبار",
+     "host": "aletihad.ae",
+     "lang": "ar",
+     "kind": "web",
+     "match": 75,
+     "quote": "مكتبة «سابور» في بغداد مركز ثقافي وملتقى العلماء - الاتحاد للأخبار"
+    },
+    {
+     "url": "https://kitabat.blog/aljawadain_library/contents/view/details?id=307",
+     "name": "خزانة سابور",
+     "site": "kitabat.blog",
+     "host": "kitabat.blog",
+     "lang": "ar",
+     "kind": "web",
+     "match": 55,
+     "quote": "العلماء يهبون مؤلفاتهم لهذه الخزانة، ذكر \"ياقوت الحموي\" في ترجمة"
+    }
+   ]
   }
  },
- "updated": "2026-12-29T09:01:30.361Z"
+ "updated": "2026-12-29T09:17:08.425Z"
 }
