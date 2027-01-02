@@ -18265,7 +18265,38 @@
      "quote": "البعد الوجودي للإنسان في رواية «التحول» لفرانز كافكا، إيمان الصغير، صحيفة القدس"
     }
    ]
+  },
+  "15468": {
+   "hash": "4256de01f1e7",
+   "checked": "2027-01-02T17:01:36.462Z",
+   "queries": [
+    "من هي «GBU-43/B MOAB» أم القنابل التي استخدمتها أمريكا اليوم؟ GBU-",
+    "جي بي يو-43/بي أم القنابل أمريكا قنبلة 1991",
+    "GBU-43/B MOAB GBU-"
+   ],
+   "sources": [
+    {
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%8A_%D8%A8%D9%8A_%D9%8A%D9%88-43/%D8%A8%D9%8A",
+     "name": "جي بي يو-43/بي",
+     "site": "ويكيبيديا العربية",
+     "host": "ar.wikipedia.org",
+     "lang": "ar",
+     "kind": "encyclopedia",
+     "match": 81,
+     "quote": "واستُوحي اسم القنبلة ولقبها من وصف الرئيس العراقي صدام حسين حرب الخليج عام 1991 بأنها «أم المعارك»."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/GBU-43/B_MOAB",
+     "name": "GBU-43/B MOAB",
+     "site": "Wikipedia",
+     "host": "en.wikipedia.org",
+     "lang": "en",
+     "kind": "encyclopedia",
+     "match": 76,
+     "quote": "The GBU-43/B Massive Ordnance Air Blast  (MOAB, , colloquially given as the Mother of All Bombs) is a large-yield bomb, developed for the United States military by Albert L. Weimorts, Jr. of the Air Force…"
+    }
+   ]
   }
  },
- "updated": "2027-01-02T16:46:24.601Z"
+ "updated": "2027-01-02T17:01:36.462Z"
 }
